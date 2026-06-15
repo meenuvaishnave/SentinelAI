@@ -1,0 +1,129 @@
+body {
+
+    margin: 0;
+
+    padding: 0;
+
+    background: #0f172a;
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+}
+
+.container {
+
+    width: 85%;
+
+    margin: auto;
+
+    padding-top: 40px;
+
+    padding-bottom: 50px;
+}
+
+h1 {
+
+    font-size: 48px;
+
+    margin-bottom: 10px;
+}
+
+.subtitle {
+
+    color: #94a3b8;
+
+    margin-bottom: 40px;
+}
+
+.upload-section {
+
+    margin-bottom: 40px;
+}
+
+input {
+
+    padding: 10px;
+}
+
+button {
+
+    padding: 12px 18px;
+
+    border: none;
+
+    background: #2563eb;
+
+    color: white;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+.dashboard-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+    margin-bottom: 40px;
+}
+
+.card {
+
+    background: #1e293b;
+
+    padding: 25px;
+
+    border-radius: 10px;
+}
+
+.card h3 {
+
+    margin-top: 0;
+
+    color: #94a3b8;
+}
+
+.card p {
+
+    font-size: 28px;
+
+    margin: 0;
+}
+
+.chart-section {
+
+    margin-bottom: 40px;
+}
+
+.chart-card {
+
+    background: #1e293b;
+
+    padding: 30px;
+
+    border-radius: 10px;
+}
+
+.analysis-section {
+
+    margin-bottom: 30px;
+}
+
+.analysis-card {
+
+    background: #1e293b;
+
+    padding: 25px;
+
+    border-radius: 10px;
+}
+
+pre {
+
+    white-space: pre-wrap;
+}

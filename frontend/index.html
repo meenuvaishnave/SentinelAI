@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SentinelAI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>SentinelAI</h1>
+
+        <p class="subtitle">
+            Enterprise Cybersecurity Monitoring Platform
+        </p>
+
+        <div class="upload-section">
+
+            <input type="file" id="logFile">
+
+            <button onclick="analyzeLog()">
+                Analyze Threat
+            </button>
+
+        </div>
+
+        <div class="dashboard-grid">
+
+            <div class="card">
+                <h3>Threat Level</h3>
+                <p id="threatLevel">-</p>
+            </div>
+
+            <div class="card">
+                <h3>Threat Score</h3>
+                <p id="threatScore">-</p>
+            </div>
+
+            <div class="card">
+                <h3>Failed Attempts</h3>
+                <p id="failedAttempts">-</p>
+            </div>
+
+            <div class="card">
+                <h3>Suspicious IPs</h3>
+                <p id="suspiciousIps">-</p>
+            </div>
+
+        </div>
+
+        <div class="chart-section">
+
+            <div class="chart-card">
+
+                <h2>Threat Severity Distribution</h2>
+
+                <canvas id="threatChart"></canvas>
+
+            </div>
+
+        </div>
+
+        <div class="analysis-section">
+
+            <h2>MITRE ATT&CK Mapping</h2>
+
+            <div class="analysis-card">
+
+                <p>
+                    <strong>Technique:</strong>
+                    <span id="mitreTechnique"></span>
+                </p>
+
+                <p>
+                    <strong>MITRE ID:</strong>
+                    <span id="mitreId"></span>
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="analysis-section">
+
+            <h2>AI Recommendations</h2>
+
+            <div class="analysis-card">
+
+                <ul id="recommendations"></ul>
+
+            </div>
+
+        </div>
+
+        <div class="analysis-section">
+
+            <h2>Threat Analysis</h2>
+
+            <div class="analysis-card">
+
+                <pre id="analysis"></pre>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
